@@ -21,10 +21,10 @@ The code for my startups is private. Each link goes to a public write-up with sc
 
 | | Role | What I did |
 | :---: | --- | --- |
-| <img src="./assets/logo-ptcl.svg" alt="" width="96"> | **AI/ML Engineering Intern**<br>PTCL Group, Risk & Assurance<br>May to Dec 2026 | I built AURA, an AI agent that checks internal audits against 72 criteria from the Institute of Internal Auditors and cites the rule and the evidence for every finding. Quality review went from a 25% sample to every audit, and the project was nominated for an innovation award. I also moved the team's on-premise model from 20B to 120B parameters and added search over past audits. |
-| <img src="./assets/logo-oakland.svg" alt="" width="96"> | **Project Manager**<br>Oakland Animal Services practicum at Northeastern<br>Jan to Apr 2026 | I led a four-person team that replaced the paper kennel cards at Oakland's city animal shelter with a QR-code portal. Looking up an animal before a meet-and-greet now takes under 30 seconds instead of five minutes. |
-| <img src="./assets/logo-kpmg.svg" alt="" width="96"> | **IT Audit Intern**<br>KPMG, Islamabad<br>Summer 2024 | I tested IT general controls (user access, change management and IT operations) on two client engagements. |
-| <img src="./assets/logo-holistiq.svg" alt="" width="96"> | **Software Development Intern**<br>Holistiq<br>Summer 2022 | I tested the onboarding, counseling and scoring flows of an education platform, wrote test cases and triaged the bugs I found. |
+| <img src="./assets/logo-ptcl.svg" alt="" width="160"> | **AI/ML Engineering Intern**<br>PTCL Group, Risk & Assurance<br>May to Dec 2026 | I built AURA, an AI agent that checks internal audits against 72 criteria from the Institute of Internal Auditors and cites the rule and the evidence for every finding. Quality review went from a 25% sample to every audit, and the project was nominated for an innovation award. I also moved the team's on-premise model from 20B to 120B parameters and added search over past audits. |
+| <img src="./assets/logo-oas-row.svg" alt="" width="160"> | **Project Manager**<br>Oakland Animal Services practicum at Northeastern<br>Jan to Apr 2026 | I led a four-person team that replaced the paper kennel cards at Oakland's city animal shelter with a QR-code portal. Looking up an animal before a meet-and-greet now takes under 30 seconds instead of five minutes. |
+| <img src="./assets/logo-kpmg.svg" alt="" width="160"> | **IT Audit Intern**<br>KPMG, Islamabad<br>Summer 2024 | I tested IT general controls (user access, change management and IT operations) on two client engagements. |
+| <img src="./assets/logo-holistiq.svg" alt="" width="160"> | **Software Development Intern**<br>Holistiq<br>Summer 2022 | I tested the onboarding, counseling and scoring flows of an education platform, wrote test cases and triaged the bugs I found. |
 
 Outside class, I'm the incoming vice president of the Sports Analytics Club at Northeastern.
 
