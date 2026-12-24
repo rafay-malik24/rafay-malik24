@@ -12,7 +12,7 @@ I got into computer science through Minecraft. When I was young I started review
 | :---: | --- | --- |
 | <img src="./assets/logo-tickmark.svg" alt="" width="32"> | [**Tickmark**](https://github.com/rafay-malik24/tickmark-showcase) | Tuition management for IGCSE, O and A Level tutors: attendance, fees, marking and an AI whiteboard |
 | <img src="./assets/logo-saathchalo.svg" alt="" width="32"> | [**SaathChalo**](https://github.com/rafay-malik24/saathchalo-showcase) | Carpooling for office colleagues, with a shared record of who owes whom for fuel |
-| <img src="./assets/logo-safeplate.svg" alt="" width="32"> | [**SafePlate**](https://github.com/rafay-malik24/safeplate-showcase) | Boston restaurant health inspections, made readable |
+| <img src="./assets/logo-safeplate.svg" alt="" width="32"> | [**SafePlate**](https://github.com/rafay-malik24/safeplate-boston) | Boston restaurant health inspections, made readable |
 | <img src="./assets/logo-oas.svg" alt="" width="32"> | [**Oakland Animal Services portal**](https://github.com/rafay-malik24/oakland-animal-services-showcase) | Care notes at the kennel for a city animal shelter; a team project I managed |
 
 The code for my startups is private. Each link goes to a public write-up with screenshots, architecture diagrams and the design decisions behind it.
